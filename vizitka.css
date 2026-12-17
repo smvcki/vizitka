@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+
+    background-color: #4b5c53;
+
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffb3d9' fill-opacity='0.15'%3E%3Ccircle cx='30' cy='20' r='4'/%3E%3Ccircle cx='20' cy='30' r='4'/%3E%3Ccircle cx='40' cy='30' r='4'/%3E%3Ccircle cx='30' cy='40' r='4'/%3E%3C/g%3E%3Ccircle cx='30' cy='30' r='2' fill='%23ffffff' fill-opacity='0.2'/%3E%3C/svg%3E");
+    background-size: 60px 60px;
+}
+
+.chst1 h1 {
+    color: rgb(229, 166, 193);
+    overflow: hidden;
+    -webkit-text-stroke: 4px rgb(44, 65, 52);
+    paint-order: stroke fill;
+}
+
+.chst1 {
+    margin-bottom: 50px;
+}
+
+.chst1 p {
+    color: rgb(238, 177, 208);
+    overflow: hidden;
+}
+
+.plato {
+    background: rgba(44, 65, 52, 0.801);
+    color: #ffffff;
+    padding: 10px 24px;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 0.02em;
+}
+
